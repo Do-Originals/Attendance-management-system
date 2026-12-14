@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "receiver:build": "tsc -p tsconfig.receiver.json",
+    "receiver:start": "npm run receiver:build && node .build-receiver/services/adms-receiver/server.js",
+    "test:receiver": "npm run receiver:build && node --test .build-receiver/tests/biometric-receiver.test.js"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

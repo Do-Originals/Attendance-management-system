@@ -19,6 +19,7 @@
 
 # production
 /build
+/.build-receiver
 
 # misc
 .DS_Store

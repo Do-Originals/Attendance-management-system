@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "outDir": ".build-receiver",
+    "rootDir": ".",
+    "incremental": false,
+    "sourceMap": true
+  },
+  "include": [
+    "src/types/database.ts",
+    "src/server/biometric/**/*.ts",
+    "services/adms-receiver/**/*.ts",
+    "tests/**/*.ts"
+  ],
+  "exclude": ["node_modules", ".next"]
+}
